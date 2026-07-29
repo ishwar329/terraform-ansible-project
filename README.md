@@ -169,7 +169,7 @@ terraform destroy
 
 GitHub: https://github.com/ishwar329
 
-LinkedIn: *(Add your LinkedIn profile here)*
+LinkedIn: www.linkedin.com/in/ishwargosavi
 
 ---
 
