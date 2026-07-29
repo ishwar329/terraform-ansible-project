@@ -1,0 +1,29 @@
+-
+  name: install docker
+  hosts: ansible_servers
+  become: yes
+
+  tasks:
+    - name: install docker when os is ubuntu
+      package:
+        name: docker.io
+        state: latest
+        update_cache: true
+
+    - name: start docker
+      service:
+        name: docker
+        state: started
+        enabled: yes
+
+    - name: adding exiting user to group docker
+      user:
+        name: ansible_user_id
+        groups: docker
+        append: yes
+
+    - name: verify that the container are running
+      command: docker ps
+
+
+
