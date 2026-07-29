@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Keys
+*.pem
+ansible-key
+ansible-key.pub
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
